@@ -1,0 +1,20 @@
+{
+  "projectName": "ASTRA CITY",
+  "version": "0.0.17",
+  "cdnLauncher": "https://raw.githubusercontent.com/Auoyp55/ASTRA-UPDATES/main/public/files/launcher",
+  "cdnCache": "",
+  "cacheMode": [],
+  "cache": [],
+  "rss": "",
+  "versionHash": "astra-v1",
+  "packageName": "com.touch.mobile.dark",
+  "servers": [],
+  "launcher": {
+    "appVersion": "0.0.17",
+    "name": "ASTRA-CITY-LAUNCHER-v0.0.17.apk",
+    "hash": "bd68d9357f911b9369eb6710907b9c4df658cf3f846a8046cad82bd778cd00eb",
+    "bytes": 28015148,
+    "size": "27 MB"
+  },
+  "filesContinue": []
+}
