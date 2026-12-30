@@ -1,0 +1,20 @@
+{
+  "projectName": "ASTRA CITY",
+  "version": "1.0.0",
+  "cdnLauncher": "",
+  "cdnCache": "",
+  "cacheMode": [],
+  "cache": [],
+  "rss": "",
+  "versionHash": "astra-v1",
+  "packageName": "com.astracity.launcher",
+  "servers": [],
+  "launcher": {
+    "appVersion": "1.0.0",
+    "name": "ASTRA-LAUNCHER.apk",
+    "hash": "",
+    "bytes": 0,
+    "size": "0 MB"
+  },
+  "filesContinue": []
+}
