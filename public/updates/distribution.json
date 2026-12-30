@@ -1,7 +1,7 @@
 {
   "projectName": "ASTRA CITY",
   "version": "0.0.17",
-  "cdnLauncher": "https://astra-updates.pages.dev/files/launcher",
+  "cdnLauncher": "https://raw.githubusercontent.com/Auoyp55/ASTRA-UPDATES/main/public/files/launcher",
   "cdnCache": "",
   "cacheMode": [],
   "cache": [],
